@@ -1,0 +1,1 @@
+This is where we're directing users to go in emails. Please move the incapture wiki [Getting Started Guide|https://incapture.atlassian.net/wiki/display/PDT/Rapture+Getting+Started+Guide] to here. The main wiki page for RaptureTutorials can give a larger context and roadmap for future tutorials.
